@@ -104,7 +104,7 @@ docker-compose --version
 ## 6. Clonar el repositorio y verificar el proyecto
 
 ```bash
-git clone https://github.com/<tu-usuario>/spark-setup-test.git
+git clone git@github.com:patricia01/spark-setup-test.git
 cd spark-setup-test
 ```
 
@@ -267,7 +267,7 @@ ls C:\hadoop\bin
 
 En PowerShell:
 ```powershell
-git clone https://github.com/<tu-usuario>/spark-setup-test.git
+git clone git@github.com:patricia01/spark-setup-test.git
 cd spark-setup-test
 ```
 
